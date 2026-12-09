@@ -1,0 +1,616 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "“%@”" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ badge, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ badge, %2$@"
+          }
+        }
+      }
+    },
+    "%@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%@%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@%2$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "%lld / %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld / %2$lld"
+          }
+        }
+      }
+    },
+    "%lld collected" : {
+
+    },
+    "%lld day streak" : {
+
+    },
+    "%lld more holiday badges" : {
+
+    },
+    "%lld of %lld characters" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld characters"
+          }
+        }
+      }
+    },
+    "%lld of %lld earned." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld earned."
+          }
+        }
+      }
+    },
+    "%lld of %lld lessons" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld lessons"
+          }
+        }
+      }
+    },
+    "%lld of %lld lessons complete" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld lessons complete"
+          }
+        }
+      }
+    },
+    "%lld of %lld parts are clear" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld parts are clear"
+          }
+        }
+      }
+    },
+    "%lld/%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "7 of 30 days" : {
+
+    },
+    "7-day streak" : {
+
+    },
+    "30-day streak" : {
+
+    },
+    "A good prompt has a task, context, an example and a format" : {
+
+    },
+    "Account" : {
+
+    },
+    "Added to your Awards" : {
+
+    },
+    "All four parts are clear" : {
+
+    },
+    "Almost there" : {
+
+    },
+    "Already have an account?" : {
+
+    },
+    "Analysing your prompt…" : {
+
+    },
+    "Answer for %@" : {
+
+    },
+    "Answer Questions" : {
+
+    },
+    "Awards" : {
+
+    },
+    "Back" : {
+
+    },
+    "Back to home" : {
+
+    },
+    "Badge earned!" : {
+
+    },
+    "badges" : {
+
+    },
+    "Build my prompt" : {
+
+    },
+    "By creating an account, you agree to our %@ and %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "By creating an account, you agree to our %1$@ and %2$@."
+          }
+        }
+      }
+    },
+    "Check my prompt" : {
+
+    },
+    "CHECKING THE 4 PARTS OF A GOOD PROMPT" : {
+
+    },
+    "Checking…" : {
+
+    },
+    "Clear roles" : {
+
+    },
+    "Clear roles badge earned" : {
+
+    },
+    "Close" : {
+
+    },
+    "Collected" : {
+
+    },
+    "Coming up" : {
+
+    },
+    "common → rarest" : {
+
+    },
+    "Complete Challenge" : {
+
+    },
+    "Complete Lesson · Get Badge" : {
+
+    },
+    "Continue" : {
+
+    },
+    "Continue with Apple" : {
+
+    },
+    "Copied" : {
+
+    },
+    "Copy prompt" : {
+
+    },
+    "Course complete!" : {
+
+    },
+    "Create a password" : {
+
+    },
+    "Create an account" : {
+
+    },
+    "day streak" : {
+
+    },
+    "Done for today · come back tomorrow" : {
+
+    },
+    "e.g. Explain supply and demand." : {
+
+    },
+    "Earned" : {
+
+    },
+    "Earned 10 Dec" : {
+
+    },
+    "Email" : {
+
+    },
+    "Email Address" : {
+
+    },
+    "Epic" : {
+
+    },
+    "Exactly right" : {
+
+    },
+    "Finish all %lld lessons" : {
+
+    },
+    "Finish the earlier lessons to unlock" : {
+
+    },
+    "Foundations trophy" : {
+
+    },
+    "Green" : {
+
+    },
+    "Habits" : {
+
+    },
+    "Hello, world!" : {
+
+    },
+    "Hi, I'm Prompty, your prompting guide!" : {
+
+    },
+    "Hide password" : {
+
+    },
+    "Holiday badges" : {
+
+    },
+    "Holo" : {
+
+    },
+    "How badges rank" : {
+
+    },
+    "Improve your Prompt" : {
+
+    },
+    "Keep showing up" : {
+
+    },
+    "L%lld" : {
+
+    },
+    "Learn to Prompt." : {
+
+    },
+    "Learning" : {
+
+    },
+    "Learning since %@" : {
+
+    },
+    "Legendary" : {
+
+    },
+    "LESSON %lld" : {
+
+    },
+    "Lesson %lld, %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Lesson %1$lld, %2$@, %3$@"
+          }
+        }
+      }
+    },
+    "Lesson 2 complete" : {
+
+    },
+    "lessons done" : {
+
+    },
+    "Limited time · Holiday editions" : {
+
+    },
+    "Locked" : {
+
+    },
+    "Makes Prompty react" : {
+
+    },
+    "Marks the lesson complete" : {
+
+    },
+    "Module %lld" : {
+
+    },
+    "Module %lld - " : {
+
+    },
+    "Module %lld · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Module %1$lld · %2$@"
+          }
+        }
+      }
+    },
+    "Module %lld: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Module %1$lld: %2$@"
+          }
+        }
+      }
+    },
+    "Module award" : {
+
+    },
+    "Name" : {
+
+    },
+    "Next" : {
+
+    },
+    "None yet. Finish a lesson during a holiday to collect its badge." : {
+
+    },
+    "Not in your prompt yet" : {
+
+    },
+    "Not to Copy." : {
+
+    },
+    "One for each part of a good prompt." : {
+
+    },
+    "Only during each holiday. Miss one and it's back next year." : {
+
+    },
+    "Option %@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Option %1$@: %2$@"
+          }
+        }
+      }
+    },
+    "Password" : {
+
+    },
+    "Please enter a valid email." : {
+
+    },
+    "Practice with Prompty" : {
+
+    },
+    "Privacy Policy" : {
+
+    },
+    "Prompt challenge done" : {
+
+    },
+    "PROMPTLY" : {
+
+    },
+    "Promptly has 4 questions" : {
+
+    },
+    "Prompty, your prompting guide" : {
+
+    },
+    "Purple" : {
+
+    },
+    "Quick check" : {
+
+    },
+    "READY TO USE" : {
+
+    },
+    "Save your progress. Collect badges. Build your prompting confidence." : {
+
+    },
+    "See all" : {
+
+    },
+    "See my awards" : {
+
+    },
+    "See the questions" : {
+
+    },
+    "Selected · Correct answer" : {
+
+    },
+    "Selected, correct answer" : {
+
+    },
+    "Share prompt" : {
+
+    },
+    "Show password" : {
+
+    },
+    "Show the next module" : {
+
+    },
+    "Shows all holiday badges" : {
+
+    },
+    "Shows this module's badges" : {
+
+    },
+    "Sign in" : {
+
+    },
+    "Sign in to save your progress and collect your badges" : {
+
+    },
+    "Sign in to start tracking your lessons, badges and streak." : {
+
+    },
+    "Sign out" : {
+
+    },
+    "Sign out?" : {
+
+    },
+    "Skip" : {
+
+    },
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Step %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "STEP %lld OF %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "STEP %1$lld OF %2$lld"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Step %1$lld of %2$lld, %3$@"
+          }
+        }
+      }
+    },
+    "Step 2 of %lld" : {
+
+    },
+    "Streaks" : {
+
+    },
+    "Tap Prompty!" : {
+
+    },
+    "Terms of Service" : {
+
+    },
+    "Try a lesson first" : {
+
+    },
+    "Try again" : {
+
+    },
+    "Try it" : {
+
+    },
+    "TRY IT YOURSELF" : {
+
+    },
+    "Type it the way you'd normally ask. Promptly will check it and ask you a few questions." : {
+
+    },
+    "Up next" : {
+
+    },
+    "Use at least 8 characters." : {
+
+    },
+    "What do you want AI to help with?" : {
+
+    },
+    "What should we call you?" : {
+
+    },
+    "Winged" : {
+
+    },
+    "You started with “%@”" : {
+
+    },
+    "You've finished all %lld modules. Keep practising to apply what you learnt." : {
+
+    },
+    "you@example.com" : {
+
+    },
+    "Your completed prompt" : {
+
+    },
+    "Your email" : {
+
+    },
+    "Your lessons, badges and streak on this device will be cleared." : {
+
+    },
+    "Your name" : {
+
+    },
+    "Your Name" : {
+
+    },
+    "YOUR ORIGINAL PROMPT" : {
+
+    },
+    "Your progress" : {
+
+    },
+    "Your prompt" : {
+
+    },
+    "YOUR PROMPT" : {
+
+    }
+  },
+  "version" : "1.0"
+}

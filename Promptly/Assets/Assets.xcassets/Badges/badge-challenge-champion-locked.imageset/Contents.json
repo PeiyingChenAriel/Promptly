@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "badge-challenge-champion-locked.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

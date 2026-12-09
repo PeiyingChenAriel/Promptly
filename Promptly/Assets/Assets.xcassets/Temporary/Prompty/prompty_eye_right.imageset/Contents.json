@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "prompty_eye_right.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

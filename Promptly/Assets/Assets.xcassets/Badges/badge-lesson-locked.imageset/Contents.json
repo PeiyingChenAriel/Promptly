@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "badge-lesson-locked.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

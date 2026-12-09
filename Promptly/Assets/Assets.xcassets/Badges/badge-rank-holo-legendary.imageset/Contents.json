@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "badge-rank-holo-legendary.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

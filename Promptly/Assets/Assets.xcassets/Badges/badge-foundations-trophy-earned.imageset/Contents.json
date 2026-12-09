@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "badge-foundations-trophy-earned.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
